@@ -1,0 +1,35 @@
+{
+  "name": "piket-guru-smeksapur",
+  "version": "1.0.0",
+  "description": "Aplikasi Desktop Piket Guru SMKN 1 Purwoasri",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "id.sch.smkn1purwoasri.piketguru.desktop",
+    "productName": "Piket Guru Smeksapur",
+    "publish": null,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "icon.ico",
+      "artifactName": "piket-guru.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Piket Guru Smeksapur"
+    }
+  }
+}
